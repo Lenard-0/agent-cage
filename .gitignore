@@ -1,0 +1,6 @@
+/target
+
+# Local agent configuration and private working documents
+/.claude
+/work
+/trelm.toml
