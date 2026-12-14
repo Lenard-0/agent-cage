@@ -1,0 +1,16 @@
+[package]
+name = "agent-cage"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Test your agent harness. A lightweight Rust toolkit for agent execution tracing and harness verification."
+license = "MIT"
+authors = ["Lachlan Hislop"]
+repository = "https://github.com/Lenard-0/agent-cage"
+documentation = "https://docs.rs/agent-cage"
+readme = "README.md"
+keywords = ["agent", "harness", "testing", "tracing", "verification"]
+categories = ["development-tools::testing", "development-tools::debugging"]
+include = ["/src", "/README.md", "/LICENSE"]
+
+[dependencies]
